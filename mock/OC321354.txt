@@ -1,0 +1,207 @@
+<ws_cl_obras>
+<datos>
+    <proy_clave>OC321354</proy_clave>
+    <proy_fechacierre>2025-02-21T00:00:00</proy_fechacierre>
+    <proy_descripcioncorta>5 PROPUESTAS PARA EL CONCURSO DE MALECÓN MARGEN IZQUIERDO Y ENLACES CON PUENTES (ETAPA 1) "SECTOR PEDRO INFANTE"</proy_descripcioncorta>
+    <proy_inversion>295054377.0000</proy_inversion>
+    <proy_localizacion>BLVD. JORGE JULIAN CHAVES CASTRO ESQ. BLVD. QUE LLEVA A PRIVANZA, CULIACÁN, SINALOA</proy_localizacion>
+    <proy_codigopostal>80100</proy_codigopostal>
+    <proy_colonia>CONGRESO DEL ESTADO</proy_colonia>
+    <proy_fechainicio>2025-03-24T00:00:00</proy_fechainicio>
+    <proy_fechatermino>2025-09-20T00:00:00</proy_fechatermino>
+    <proy_etapa>OBRA NEGOCIADA</proy_etapa>
+    <proy_superficie_construida>0.0000</proy_superficie_construida>
+    <proy_superficie_terreno>0.0000</proy_superficie_terreno>
+    <proy_sectordescripcion>Gobierno</proy_sectordescripcion>
+    <proy_descripcionlarga>LICITACION: OPPU-EST-LP-003-2025, ETAPA: OBRA NEGOCIADA: SE HA DEFINIDO FECHA TENTATIVA DE INICIO DE OBRA, TIPO DE TRABAJO: OBRA NUEVA</proy_descripcionlarga>
+    <tiob_descripcion>MARITIMAS</tiob_descripcion>
+    <suge_descripcion>INFRAESTRUCTURA</suge_descripcion>
+    <gene_descripcion>INFRAESTRUCTURA</gene_descripcion>
+    <desa_descripcion>OBRA NUEVA</desa_descripcion>
+    <esta_descripcion>SINALOA</esta_descripcion>
+    <zona_descripcion>NOROESTE</zona_descripcion>
+    <muni_descripcion>CULIACAN</muni_descripcion>
+    <proy_tipoproyectodescripcion>Proyecto contratado</proy_tipoproyectodescripcion>
+    <descripcionextra>CON TRABAJOS DE TRAZO Y NIVELACIÓN DEL TERRENO, TERRACERÍAS, OBRA CIVIL, BANQUETAS, GUARNICIONES, ANDADORES, ALUMBRADO, BARANDAL, BANCAS Y OBRAS COMPLEMENTARIAS. </descripcionextra>
+    <observaciones>OBRA EN PROCESO DE CONCURSO.</observaciones>
+    <proy_ubicacionlatitud>24.798715</proy_ubicacionlatitud>
+    <proy_ubicacionlongitud>-107.414139</proy_ubicacionlongitud>
+    <region_cadeco>Pacífico</region_cadeco>
+    <num_sucursal_cadeco>23</num_sucursal_cadeco>
+    <sucursal_cadeco>Culiacán</sucursal_cadeco>
+    <CIAS>
+      <CIA>
+        <comp_razon_social>CONSTRUCTORA E INMOBILIARIA LM</comp_razon_social>
+        <sucu_calle>CUAUHTEMOC # 65 OTE.</sucu_calle>
+        <sucu_colonia>BIENESTAR</sucu_colonia>
+        <sucu_codigopostal>81260</sucu_codigopostal>
+        <sucu_lada>668</sucu_lada>
+        <sucu_telefono1>8152 932</sucu_telefono1>
+        <sucu_telefono2>8121 441</sucu_telefono2>
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>AHOME</sucu_muni_descripcion>
+        <roco_descripcion>CONCURSANTE</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>YESSER </cont_nombre>
+            <cont_paterno>DIMAS </cont_paterno>
+            <cont_materno>SERRANO </cont_materno>
+            <cont_email>y_dimas@hotmail.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>CONSTRUCTORA REMCO / CONSTRUCTORA MAJOLVA</comp_razon_social>
+        <sucu_calle>BENITO JUAREZ ORIENTE # 2256</sucu_calle>
+        <sucu_colonia>MIGUEL HIDALGO</sucu_colonia>
+        <sucu_codigopostal>80090</sucu_codigopostal>
+        <sucu_lada>667</sucu_lada>
+        <sucu_telefono1>762 4983 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>CULIACAN</sucu_muni_descripcion>
+        <roco_descripcion>CONCURSANTE</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>RUBEN</cont_nombre>
+            <cont_paterno>BARRERO</cont_paterno>
+            <cont_materno />
+            <cont_email>remco_compras@hotmail.com</cont_email>
+            <cont_extension />
+            <cont_celular>6671846512</cont_celular>
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>CONSTRUCTORA Y ARRENDADORA LOPEZ  /  GRUPO CALSA</comp_razon_social>
+        <sucu_calle>CARRETERA LOS MOCHIS - SAN BLAS KILÓMETRO 0+000</sucu_calle>
+        <sucu_colonia>MIGUEL HIDALGO</sucu_colonia>
+        <sucu_codigopostal>81210</sucu_codigopostal>
+        <sucu_lada>668</sucu_lada>
+        <sucu_telefono1>8241 421 </sucu_telefono1>
+        <sucu_telefono2>8241 326 </sucu_telefono2>
+        <sucu_telefono3>8241 367 </sucu_telefono3>
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>AHOME</sucu_muni_descripcion>
+        <roco_descripcion>CONCURSANTE</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>RAFAEL</cont_nombre>
+            <cont_paterno>PAYAN</cont_paterno>
+            <cont_materno />
+            <cont_email>rafaelpayan@grupocalsa.com.mx</cont_email>
+            <cont_extension>120</cont_extension>
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>EDIFICACIONES Y OBRAS JUBE</comp_razon_social>
+        <sucu_calle>CALLE TORRANCE # 2209</sucu_calle>
+        <sucu_colonia>LA CANTERA</sucu_colonia>
+        <sucu_codigopostal>81290</sucu_codigopostal>
+        <sucu_lada>668</sucu_lada>
+        <sucu_telefono1>1306 512 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>AHOME</sucu_muni_descripcion>
+        <roco_descripcion>CONCURSANTE</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COSTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>LUIS ALBERTO</cont_nombre>
+            <cont_paterno>MONTENEGRO</cont_paterno>
+            <cont_materno>LEYVA</cont_materno>
+            <cont_email>finanzasjube@hotmail.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>GOBIERNO DEL ESTADO DE SINALOA </comp_razon_social>
+        <sucu_calle>AV. INSURGENTES S/N PALACIO DE GOBIERNO PRIMER PISO</sucu_calle>
+        <sucu_colonia>CENTRO</sucu_colonia>
+        <sucu_codigopostal>80129</sucu_codigopostal>
+        <sucu_lada>667</sucu_lada>
+        <sucu_telefono1>7587 000 </sucu_telefono1>
+        <sucu_telefono2>7587 029 </sucu_telefono2>
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>CULIACAN</sucu_muni_descripcion>
+        <roco_descripcion>DEPENDENCIA / ENTIDAD</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>DIRECTOR DE PROYECTOS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>JOSÉ MANUEL</cont_nombre>
+            <cont_paterno>ACOSTA</cont_paterno>
+            <cont_materno />
+            <cont_email>josemanuel.acosta@sinaloa.gob.mx</cont_email>
+            <cont_extension>2403</cont_extension>
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>JEFE DE CONCURSOS</cont_puesto>
+            <cont_titulo>LIC.</cont_titulo>
+            <cont_nombre>ABRAHAM</cont_nombre>
+            <cont_paterno>SERRANO</cont_paterno>
+            <cont_materno>VARGAS</cont_materno>
+            <cont_email>abraham.serrano@sinaloa.gob.mx</cont_email>
+            <cont_extension>2458</cont_extension>
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>ING. EMILIO CONTRERAS MENDOZA / EDIFICACION, CONSTRUCCION Y MAQUINARIA DE CULIACAN</comp_razon_social>
+        <sucu_calle>SIERRA TARAHUMARA # 1171</sucu_calle>
+        <sucu_colonia>CAÑADAS</sucu_colonia>
+        <sucu_codigopostal>80178</sucu_codigopostal>
+        <sucu_lada>667</sucu_lada>
+        <sucu_telefono1>9921 905 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>SINALOA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>CULIACAN</sucu_muni_descripcion>
+        <roco_descripcion>CONCURSANTE</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>LIC.</cont_titulo>
+            <cont_nombre>GRISELDA</cont_nombre>
+            <cont_paterno>LEAL</cont_paterno>
+            <cont_materno />
+            <cont_email>facturacionecm74@hotmail.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+    </CIAS>
+  </datos>
+</ws_cl_obras>

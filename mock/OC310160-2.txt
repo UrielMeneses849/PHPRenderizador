@@ -1,0 +1,222 @@
+  <ws_cl_obras>
+  <datos>
+    <proy_clave>OC310160-2</proy_clave>
+    <proy_fechacierre>2025-11-24T00:00:00</proy_fechacierre>
+    <proy_descripcioncorta>EDIFICIO EN 14 NIVELES PARA 61 DEPARTAMENTOS DE SEMI-LUJO (TORRE 1) (INSTALACIONES Y ACABADOS) "OPEN SKIES"</proy_descripcioncorta>
+    <proy_inversion>296748700.0000</proy_inversion>
+    <proy_localizacion>SAN IGNACIO DE LOYOLA # 325 (JUNTO AL SANATORIO ESPAÑOL), TORREÓN, COAHUILA</proy_localizacion>
+    <proy_codigopostal>27420</proy_codigopostal>
+    <proy_colonia>LA UNION</proy_colonia>
+    <proy_fechainicio>2025-09-05T00:00:00</proy_fechainicio>
+    <proy_fechatermino>2026-06-05T00:00:00</proy_fechatermino>
+    <proy_etapa>OBRA NEGOCIADA</proy_etapa>
+    <proy_superficie_construida>10394.0000</proy_superficie_construida>
+    <proy_superficie_terreno>0.0000</proy_superficie_terreno>
+    <proy_sectordescripcion>Privado</proy_sectordescripcion>
+    <proy_descripcionlarga>ETAPA: INICIO, TIPO DE TRABAJO: OBRA NUEVA, NO.DE EDIFICIOS: 1, NO.DE NIVELES: 14, TAMAÑO: SUPERFICIE CUBIERTA CONSTRUIDA: 10394 M², Categoria: LUJO, Superficie Promedio: 142 M², Superficie Minima: 70 M², Superficie Maxima: 215 M², No de recamaras: 2, No de baños completos: 2, No de Estacionamientos por vivienda: 1, No de Estacionamientos en Total: 61, COCINA, COMEDOR, SALA.</proy_descripcionlarga>
+    <tiob_descripcion>RESTAURANTES Y SALONES DE EVENTOS</tiob_descripcion>
+    <suge_descripcion>EDIFICACIÓN</suge_descripcion>
+    <gene_descripcion>COMERCIAL</gene_descripcion>
+    <desa_descripcion>OBRA NUEVA</desa_descripcion>
+    <esta_descripcion>COAHUILA</esta_descripcion>
+    <zona_descripcion>NORESTE</zona_descripcion>
+    <muni_descripcion>TORREON</muni_descripcion>
+    <proy_tipoproyectodescripcion>Proyecto contratado</proy_tipoproyectodescripcion>
+    <caracteristicas>CIMENTACION: Profunda . IMPERMEABILIZANTE: Asfalto. . </caracteristicas>
+    <descripcionextra>CONTARÁ CON: PISCINA, LUDOTECA, SALÓN GOURMET, ÁREAS VERDES, ZONA DE RELAJACIÓN, SALA DE PROYECCIÓN, ESPACIOS PARA MASCOTAS, SALA DE TRABAJO, SALÓN DE JUEGOS, CANCHA DE PADEL.</descripcionextra>
+    <acabados>INSTALACIONES: Elevadores, Instalaciones Eléctricas, Instalaciones Hidrosanitarias, CALENTADOR ELÉCTRICO, MUROS DIVISORIOS: MUROS DE CELOCRETO, IMPERMEABILIZANTE: Asfalto, ACABADOS DE PISOS: Loseta Cerámica, ACABADOS EN MUROS: Pintura, YESO,FACHADA: Aluminio Vidrio</acabados>
+    <observaciones>LA INVERSIÓN PUBLICADA REPRESENTA EL MONTO TOTAL DE LA OBRA. LAS FECHAS PUBLICADAS CORRESPONDEN A LOS TRABAJOS DE INSTALACIONES Y ACABADOS. LA SUPERFICIE TOTAL A CONSTRUIR CONTIENE LA ZONA HABITABLE MAS UN 20% DE SUPERFICIE CUBIERTA, QUE CORRESPONDE A ÁREAS COMUNES, DE SERVICIOS Y CIRCULACIÓN. PARA MAYOR INFORMACIÓN RELACIONADA AL PROYECTO, DIRIGIRSE CON LA LIC. YAZMIN TELLO, ENCARGADA DE COMPRAS.</observaciones>
+    <proy_ubicacionlatitud>25.604443</proy_ubicacionlatitud>
+    <proy_ubicacionlongitud>-103.398273</proy_ubicacionlongitud>
+    <region_cadeco>Laguna</region_cadeco>
+    <num_sucursal_cadeco>17</num_sucursal_cadeco>
+    <sucursal_cadeco>Torreón</sucursal_cadeco>
+    <CIAS>
+      <CIA>
+        <comp_razon_social>AXIOMA PROYECTOS</comp_razon_social>
+        <sucu_calle>RIO MISSOURI # 600 INT. 213-B</sucu_calle>
+        <sucu_colonia>DEL VALLE</sucu_colonia>
+        <sucu_codigopostal>66220</sucu_codigopostal>
+        <sucu_lada>81</sucu_lada>
+        <sucu_telefono1>8676 2525 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>NUEVO LEON</sucu_esta_descripcion>
+        <sucu_muni_descripcion>SAN PEDRO GARZA GARCIA</sucu_muni_descripcion>
+        <roco_descripcion>SUBCONTRATISTA DE INSTALACIONES ELECTRICAS, HIDRAULICAS Y A. ACOND.</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>COMISIONADO DE PRODUCCION, DISTRIBUCION Y VENTAS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>SILVIA </cont_nombre>
+            <cont_paterno>LEAL</cont_paterno>
+            <cont_materno />
+            <cont_email>sleal@axiomaproyectos.mx</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE PROYECTOS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>ADOLFO </cont_nombre>
+            <cont_paterno>DIAZ</cont_paterno>
+            <cont_materno>HINOJOSA</cont_materno>
+            <cont_email>adiaz@axiomaproyectos.mx</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>GERENTE DE COSTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>SERGIO</cont_nombre>
+            <cont_paterno>HERNANDEZ</cont_paterno>
+            <cont_materno />
+            <cont_email>shernandez@axiomaproyectos.mx</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>CONSORCIO DE CIMENTACIONES Y CONSTRUCCIONES / AS CONSTRUCCIONES Y CIMENTACIONES / AS CIMENTACIONES</comp_razon_social>
+        <sucu_calle>LA OPINION # 555</sucu_calle>
+        <sucu_colonia>TORREÓN CENTRO</sucu_colonia>
+        <sucu_codigopostal>27000</sucu_codigopostal>
+        <sucu_lada>871</sucu_lada>
+        <sucu_telefono1>7189 393</sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>COAHUILA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>TORREON</sucu_muni_descripcion>
+        <roco_descripcion>SUBCONTRATISTA DE CIMENTACION</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COSTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>LUIS ALFREDO </cont_nombre>
+            <cont_paterno>GONZALEZ</cont_paterno>
+            <cont_materno>JAQUEZ</cont_materno>
+            <cont_email>cimenta.tecnico@gmail.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>GERENTE DE PROYECTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>JAVIER</cont_nombre>
+            <cont_paterno>ELIZONDO</cont_paterno>
+            <cont_materno />
+            <cont_email>cimenta.tecnico@gmail.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>GRUPO CRECENTO</comp_razon_social>
+        <sucu_calle>C. PEZ GALLO #224</sucu_calle>
+        <sucu_colonia>LO MANGOS</sucu_colonia>
+        <sucu_codigopostal>48310</sucu_codigopostal>
+        <sucu_lada>322</sucu_lada>
+        <sucu_telefono1>3080 042 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>JALISCO</sucu_esta_descripcion>
+        <sucu_muni_descripcion>PUERTO VALLARTA</sucu_muni_descripcion>
+        <roco_descripcion>DESARROLLADOR</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COSTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>BRENDA</cont_nombre>
+            <cont_paterno>PONCE</cont_paterno>
+            <cont_materno />
+            <cont_email>brenda.ponce@crecento.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE PROYECTOS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>NATALI</cont_nombre>
+            <cont_paterno>GOMEZ</cont_paterno>
+            <cont_materno />
+            <cont_email>natali.gomez@crecento.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>PSC / PREFABRICADOS Y SISTEMAS PARA LA CONSTRUCCION</comp_razon_social>
+        <sucu_calle>MANUEL ÁVILA CAMACHO # 2777</sucu_calle>
+        <sucu_colonia>MAGDALENAS</sucu_colonia>
+        <sucu_codigopostal>27010</sucu_codigopostal>
+        <sucu_lada>871</sucu_lada>
+        <sucu_telefono1>7131 870 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>COAHUILA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>TORREON</sucu_muni_descripcion>
+        <roco_descripcion>SUBCONTRATISTA</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>LIC.</cont_titulo>
+            <cont_nombre>YAZMIN</cont_nombre>
+            <cont_paterno>TELLO</cont_paterno>
+            <cont_materno />
+            <cont_email>yazmin.tello@psconstruccion.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COSTOS</cont_puesto>
+            <cont_titulo>ING.</cont_titulo>
+            <cont_nombre>JOSE DE JESUS</cont_nombre>
+            <cont_paterno>RODRIGUEZ</cont_paterno>
+            <cont_materno />
+            <cont_email>jesus.rodriguez@psconstruccion.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+      <CIA>
+        <comp_razon_social>TAYCO TALLER DE ARQUITECTURA Y CONSTRUCCION</comp_razon_social>
+        <sucu_calle>BLVD. LAS QUINTAS # 200</sucu_calle>
+        <sucu_colonia>QUINTAS SAN ISIDRO</sucu_colonia>
+        <sucu_codigopostal>27016</sucu_codigopostal>
+        <sucu_lada>871</sucu_lada>
+        <sucu_telefono1>7479 969 </sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>COAHUILA</sucu_esta_descripcion>
+        <sucu_muni_descripcion>TORREON</sucu_muni_descripcion>
+        <roco_descripcion>SUBCONTRATISTA DE INSTALACIONES</roco_descripcion>
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COSTOS</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>LEOPOLDO</cont_nombre>
+            <cont_paterno>SERRATO</cont_paterno>
+            <cont_materno />
+            <cont_email>lserrato@taycoarquitectura.com</cont_email>
+            <cont_extension />
+            <cont_celular />
+          </CONTACTO>
+        </CONTACTOS>
+      </CIA>
+    </CIAS>
+  </datos>
+  </ws_cl_obras>

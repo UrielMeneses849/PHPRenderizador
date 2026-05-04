@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WS_CL_OBRAS>
+  <datos>
+    <Clave_Proyecto>OC100001</Clave_Proyecto>
+    <Fecha_Publicacion>2026-01-02</Fecha_Publicacion>
+    <Tipo_Proyecto>Proyecto contratado</Tipo_Proyecto>
+    <Proyecto>Edificio residencial en Guadalajara</Proyecto>
+    <Etapa>Obra Negociada</Etapa>
+    <Tipo_Desarrollo>Obra Nueva</Tipo_Desarrollo>
+    <Region>Jalisco</Region>
+    <Estado_Proyecto>Jalisco</Estado_Proyecto>
+    <Del_Cd_Mun_Proyecto>Zapopan</Del_Cd_Mun_Proyecto>
+    <Localizacion1>Av. Vallarta 3200</Localizacion1>
+    <Inversion>35000000</Inversion>
+    <Genero>Vivienda</Genero>
+    <Subgenero>Residencial</Subgenero>
+    <Tipo_Obra>Condominios</Tipo_Obra>
+    <Compania>Constructora Delta</Compania>
+    <Nombre_1>Carlos</Nombre_1>
+    <Paterno_1>Ramirez</Paterno_1>
+    <Materno_1>Lopez</Materno_1>
+    <Puesto_1>Director de Obra</Puesto_1>
+    <Email_1>carlos@delta.com</Email_1>
+  </datos>
+</WS_CL_OBRAS>

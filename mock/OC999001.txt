@@ -1,0 +1,82 @@
+<ws_cl_obras>
+  <datos>
+    <proy_clave>OC999001</proy_clave>
+    <proy_fechacierre>2026-03-15T00:00:00</proy_fechacierre>
+    <proy_descripcioncorta>TORRE CORPORATIVA DE 12 NIVELES CON ÁREA COMERCIAL EN PLANTA BAJA "NOVA CENTER"</proy_descripcioncorta>
+    <proy_inversion>185000000.0000</proy_inversion>
+    <proy_localizacion>AV. INSURGENTES SUR #1450, COL. ACTIPAN, BENITO JUÁREZ, CDMX</proy_localizacion>
+    <proy_codigopostal>03230</proy_codigopostal>
+    <proy_colonia>ACTIPAN</proy_colonia>
+    <proy_fechainicio>2026-04-01T00:00:00</proy_fechainicio>
+    <proy_fechatermino>2027-01-30T00:00:00</proy_fechatermino>
+    <proy_etapa>PLANEACIÓN</proy_etapa>
+    <proy_superficie_construida>8500.0000</proy_superficie_construida>
+    <proy_superficie_terreno>1200.0000</proy_superficie_terreno>
+    <proy_sectordescripcion>Privado</proy_sectordescripcion>
+    <proy_descripcionlarga>ETAPA: PLANEACIÓN, TIPO DE TRABAJO: OBRA NUEVA, NO. DE NIVELES: 12, USO: CORPORATIVO, CON ÁREA COMERCIAL EN PLANTA BAJA Y ESTACIONAMIENTO SUBTERRÁNEO.</proy_descripcionlarga>
+    <tiob_descripcion>EDIFICIOS CORPORATIVOS</tiob_descripcion>
+    <suge_descripcion>CORPORATIVO</suge_descripcion>
+    <gene_descripcion>EDIFICACION</gene_descripcion>
+    <desa_descripcion>OBRA NUEVA</desa_descripcion>
+    <esta_descripcion>CIUDAD DE MÉXICO</esta_descripcion>
+    <zona_descripcion>CENTRO</zona_descripcion>
+    <muni_descripcion>BENITO JUAREZ</muni_descripcion>
+    <proy_tipoproyectodescripcion>Proyecto en desarrollo</proy_tipoproyectodescripcion>
+
+    <caracteristicas>CIMENTACIÓN: PILOTES PROFUNDOS. ESTRUCTURA: CONCRETO ARMADO.</caracteristicas>
+    <descripcionextra>INCLUIRÁ: LOBBY DOBLE ALTURA, ELEVADORES INTELIGENTES, ÁREA DE COMEDORES, TERRAZAS VERDES.</descripcionextra>
+    <acabados>FACHADA: MURO CORTINA. PISOS: PORCELANATO. MUROS: TABLAROCA Y PINTURA VINÍLICA.</acabados>
+    <observaciones>PROYECTO EN ETAPA DE DISEÑO EJECUTIVO. SUJETO A CAMBIOS SEGÚN LICENCIAS Y PERMISOS.</observaciones>
+
+    <proy_ubicacionlatitud>19.3738</proy_ubicacionlatitud>
+    <proy_ubicacionlongitud>-99.1785</proy_ubicacionlongitud>
+
+    <region_cadeco>Centro</region_cadeco>
+    <num_sucursal_cadeco>5</num_sucursal_cadeco>
+    <sucursal_cadeco>CDMX Sur</sucursal_cadeco>
+
+    <CIAS>
+      <CIA>
+        <comp_razon_social>GRUPO ARQUITECTURA MODERNA SA DE CV</comp_razon_social>
+        <sucu_calle>AV. UNIVERSIDAD #1200</sucu_calle>
+        <sucu_colonia>DEL VALLE</sucu_colonia>
+        <sucu_codigopostal>03100</sucu_codigopostal>
+        <sucu_lada>55</sucu_lada>
+        <sucu_telefono1>5588 1122</sucu_telefono1>
+        <sucu_telefono2 />
+        <sucu_telefono3 />
+        <sucu_fax />
+        <pais_nombre>MEXICO</pais_nombre>
+        <sucu_esta_descripcion>CIUDAD DE MÉXICO</sucu_esta_descripcion>
+        <sucu_muni_descripcion>BENITO JUAREZ</sucu_muni_descripcion>
+        <roco_descripcion>DESARROLLADOR</roco_descripcion>
+
+        <CONTACTOS>
+          <CONTACTO>
+            <cont_puesto>DIRECTOR DE PROYECTO</cont_puesto>
+            <cont_titulo>ARQ.</cont_titulo>
+            <cont_nombre>CARLOS</cont_nombre>
+            <cont_paterno>RAMIREZ</cont_paterno>
+            <cont_materno>LOPEZ</cont_materno>
+            <cont_email>carlos.ramirez@grupoam.com</cont_email>
+            <cont_extension>101</cont_extension>
+            <cont_celular>5512345678</cont_celular>
+          </CONTACTO>
+
+          <CONTACTO>
+            <cont_puesto>ENCARGADO DE COMPRAS</cont_puesto>
+            <cont_titulo>LIC.</cont_titulo>
+            <cont_nombre>MARIA</cont_nombre>
+            <cont_paterno>GONZALEZ</cont_paterno>
+            <cont_materno>TORRES</cont_materno>
+            <cont_email>compras@grupoam.com</cont_email>
+            <cont_extension>205</cont_extension>
+            <cont_celular>5598765432</cont_celular>
+          </CONTACTO>
+        </CONTACTOS>
+
+      </CIA>
+    </CIAS>
+
+  </datos>
+</ws_cl_obras>
